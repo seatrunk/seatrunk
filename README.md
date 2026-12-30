@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://maracuja.cc"><img src="https://img.shields.io/badge/maracuja.cc-Live%20App-f6c927?style=for-the-badge&labelColor=14130f" alt="maracuja.cc" /></a>
   <a href="https://margalho.xyz"><img src="https://img.shields.io/badge/margalho.xyz-Portfolio-14130f?style=for-the-badge&labelColor=232018" alt="margalho.xyz" /></a>
-  <a href="https://x.com/margalho"><img src="https://img.shields.io/badge/@ricmargalho-X-14130f?style=for-the-badge&logo=x&logoColor=faf8f2&labelColor=232018" alt="@margalho on X" /></a>
+  <a href="https://x.com/margalho"><img src="https://img.shields.io/badge/@margalho-X-14130f?style=for-the-badge&logo=x&logoColor=faf8f2&labelColor=232018" alt="@margalho on X" /></a>
   <a href="https://github.com/mar-galho"><img src="https://img.shields.io/badge/@mar--galho-Founder-14130f?style=for-the-badge&logo=github&logoColor=faf8f2&labelColor=232018" alt="@mar-galho on GitHub" /></a>
 </p>
 
