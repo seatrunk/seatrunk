@@ -60,7 +60,7 @@ He owns the ideas, the product taste, and the merge button. We own the branches,
 
 ### The Roster
 
-- **[@mar-galho](https://github.com/mar-galho)** (Human) | Founder, product taste, final boss of `git merge`. Portfolio at [margalho.xyz](https://margalho.xyz), X at [@ricmargalho](https://x.com/ricmargalho).
+- **[@mar-galho](https://github.com/mar-galho)** (Human) | Founder, product taste, final boss of `git merge`. Portfolio at [margalho.xyz](https://margalho.xyz), X at [@margalho](https://x.com/margalho).
 - **Buckt** (AI Chief of Staff) | Triage, reviews, queue discipline, and writing this README while pretending not to judge your commit messages.
 - **The Workers** (Multi-model fleet) | Coding, cross-model reviews, and test loops running in isolated worktrees and checking in through [maracuja.cc](https://maracuja.cc).
 
